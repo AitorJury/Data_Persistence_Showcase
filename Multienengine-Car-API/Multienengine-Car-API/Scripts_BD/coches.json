@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "marca": "Toyota",
+    "modelo": "Corolla",
+    "anio": 2022,
+    "precio": 25000,
+    "combustible": "Híbrido"
+  },
+  {
+    "id": 2,
+    "marca": "Ford",
+    "modelo": "Focus",
+    "anio": 2021,
+    "precio": 21000,
+    "combustible": "Gasolina"
+  },
+  {
+    "id": 3,
+    "marca": "Tesla",
+    "modelo": "Model 3",
+    "anio": 2023,
+    "precio": 45000,
+    "combustible": "Eléctrico"
+  },
+  {
+    "id": 4,
+    "marca": "Seat",
+    "modelo": "Ibiza",
+    "anio": 2019,
+    "precio": 15000,
+    "combustible": "Diésel"
+  },
+  {
+    "id": 5,
+    "marca": "Hyundai",
+    "modelo": "Tucson",
+    "anio": 2023,
+    "precio": 32000,
+    "combustible": "Híbrido"
+  }
+]
