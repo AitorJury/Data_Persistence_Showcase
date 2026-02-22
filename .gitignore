@@ -1,0 +1,46 @@
+# --- Java & IDEs ---
+*.class
+bin/
+*/bin/
+out/
+.vscode/
+.idea/
+*.iml
+
+# --- Python (CRÍTICO) ---
+# Ignora el entorno virtual y dependencias locales
+venv/
+env/
+ENV/
+dist/
+build/
+*.egg-info/
+
+# Ignora los archivos compilados de Python
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --- Bases de Datos Locales ---
+# No queremos subir la base de datos entera, solo los scripts .sql o .json
+*.db
+*.sqlite
+*.sqlite3
+*.mdb
+*.ldf
+*.mdf
+*.local.mongo
+
+# --- Logs, Volcados y Configuración ---
+*.log
+*.sql.gz
+*.dump
+config.properties
+hibernate.cfg.xml.local
+.env
+
+# --- Archivos de Sistema ---
+.DS_Store
+Thumbs.db
+desktop.ini
